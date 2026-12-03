@@ -38,7 +38,7 @@ Then open http://localhost:8080 — or open `game/index.html` directly in a desk
 - `game/src/audio.js` — synthesised sound effects (engine hum follows speed), no audio files.
 - `game/src/input.js` — keyboard + mouse input (edge-triggered, so a tap fires once).
 - `game/src/shots.js` — deterministic staged screenshots: the game drives itself with the autopilot and freezes at the shot frame.
-- `screenshots/` — four real frames from the running game: title, mid-race, final lap at the line, results.
+- `screenshots/` — four real frames from the running game: final lap at the line, mid-race, title, results.
 
 ---
 
